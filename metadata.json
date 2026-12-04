@@ -1,0 +1,6 @@
+{
+  "name": "Beyond Imagination — Blender 3D Workshop",
+  "description": "An interactive, responsive 3D showcase presenting our collaborative Blender workshop, creative workflow, project renders, and real-time Three.js 3D studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
